@@ -1,29 +1,38 @@
-# Hi, I'm Sawaira! 
+# Sawaira
 
-### Flutter Developer | Dart Enthusiast 
+### Flutter Developer | Mobile Application Development
 
-Welcome to my GitHub profile!
+I am a Flutter Developer focused on building responsive, intuitive, and user-centered mobile applications. I am passionate about software development, clean code, and continuously improving my technical skills.
 
-I'm passionate about mobile app development and currently exploring Flutter and Dart.
+## Professional Overview
 
-### 💻 About Me
--  Learning Flutter & Dart.
-- Building mobile applications.
--  Starting my 60 Days Flutter Development Journey.
--  Working towards becoming a skilled Flutter Developer.
+- Developing cross-platform mobile applications using Flutter.
+- Working with Dart for application development.
+- Building responsive and maintainable user interfaces.
+- Exploring modern mobile development practices.
+- Continuously expanding my knowledge of software engineering.
 
-###  Technologies & Tools
-- Flutter
-- Dart
-- VS Code
-- Git & GitHub
+## Technical Skills
 
-### 📌 Current Journey
-Currently working on my first Flutter project: **TaskFlow**.
+**Languages:** Dart
 
-I'll be sharing my projects, learning experiences, and progress here.
+**Frameworks:** Flutter
 
-### 🤝 Let's Connect
-- GitHub: https://github.com/sawaira-razmin
+**Development Tools:** Visual Studio Code, Android Studio
 
-**Keep Learning. Keep Building. Keep Growing! 💙**
+**Version Control:** Git, GitHub
+
+## Projects
+
+### TaskFlow
+A mobile application developed using Flutter as part of my mobile application development practice.
+
+More projects and technical implementations will be added as development progresses.
+
+## Contact
+
+GitHub: [sawaira-razmin](https://github.com/sawaira-razmin)
+
+---
+
+*Committed to continuous learning and professional growth in mobile application development.*
