@@ -1,18 +1,18 @@
-# Hi, I'm Sawaira! 👋
+# Hi, I'm Sawaira! 
 
-### Flutter Developer | Dart Enthusiast 🚀
+### Flutter Developer | Dart Enthusiast 
 
 Welcome to my GitHub profile!
 
 I'm passionate about mobile app development and currently exploring Flutter and Dart.
 
 ### 💻 About Me
-- 🌱 Learning Flutter & Dart.
-- 📱 Building mobile applications.
-- 🚀 Starting my 60 Days Flutter Development Journey.
-- 🎯 Working towards becoming a skilled Flutter Developer.
+-  Learning Flutter & Dart.
+- Building mobile applications.
+-  Starting my 60 Days Flutter Development Journey.
+-  Working towards becoming a skilled Flutter Developer.
 
-### 🛠️ Technologies & Tools
+###  Technologies & Tools
 - Flutter
 - Dart
 - VS Code
